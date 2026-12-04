@@ -27,6 +27,7 @@ env/
 # Logs and generated game data
 *.log
 game_state.jsonl
+game_events.jsonl
 
 # Operating system files
 .DS_Store
