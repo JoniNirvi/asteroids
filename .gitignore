@@ -1,13 +1,33 @@
 # Python-generated files
 __pycache__/
-*.py[oc]
+*.py[cod]
 build/
 dist/
 wheels/
-*.egg-info
+*.egg-info/
 
 # Virtual environments
-.venv
+.venv/
+venv/
+env/
 
-# Other
+# IDEs and editors
+.idea/
+.vscode/
+.zed/
+
+# Testing and caching
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables
+.env
+
+# Logs and generated game data
+*.log
 game_state.jsonl
+
+# Operating system files
+.DS_Store
+Thumbs.db
